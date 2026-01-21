@@ -1,0 +1,10 @@
+let MyDate = new Date();
+console.log(MyDate.getFullYear())
+console.log(MyDate.getMonth())
+MyDate.setDate(23)
+console.log(MyDate.getDate())
+console.log(MyDate.getDay())
+console.log(MyDate.getHours())
+console.log(MyDate.getMinutes())
+console.log(MyDate.getSeconds())
+console.log(MyDate.getMilliseconds())
