@@ -11,7 +11,7 @@ function add(x,y){
 }
 
 let result = add(5,9);
-console.log(result);
+// console.log(result);
 
 
 //hoisting
@@ -19,7 +19,7 @@ console.log(result);
 myFunc(1,2,3);
 
 function myFunc(a,b,c){
-    console.log(a,b,c);
+    // console.log(a,b,c);
 }
 
 
@@ -30,7 +30,7 @@ function get(p,q){
 }
 
 let sum=get;
-console.log(sum(20,30));
+// console.log(sum(20,30));
 
 
 //nested function
@@ -38,7 +38,7 @@ console.log(sum(20,30));
 function shamim(m){
     function bristy(n){
         function israt(o){
-            console.log(m+n+o);
+            // console.log(m+n+o);
         }
         israt("Younger sister \n");
     }
@@ -60,14 +60,14 @@ function count(r,s,fun){
 }
 
 let final = count(3,4,total);
-console.log(final);
+// console.log(final);
 
 
 //anonymus function
 
 (
     function(){
-        console.log("anonymus")
+        // console.log("anonymus")
     }
 )
 ()
@@ -75,5 +75,54 @@ console.log(final);
 //function expression
 let y= function(c,d){return c/d}
 
-console.log(y(10,2))
+// console.log(y(10,2))
 
+
+//pass by value of primitives values
+
+function hablu(g){
+    g=g*g;
+    return g;
+}
+
+let h=10;
+let result1 = hablu(h)
+console.log(result1)
+
+
+//pass by value of reference values
+
+let person ={
+    name: "shamim",
+    age: 20
+}
+
+function increase(obj){
+    obj.age +=1;
+}
+increase(person);
+console.log(person)
+
+
+
+//recursion in function
+
+function hello(number){
+    if(number==0)
+        return;
+    console.log(number);
+    hello(number-1);
+}
+
+hello(10);
+
+
+
+//default parameter
+
+function name(n="Shamim"){
+    console.log(n)
+}
+
+name();
+name("Bristy")
